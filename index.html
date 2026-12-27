@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fadil Bello — Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Fadil Bello is a full-stack developer based in Nigeria (WAT), building privacy-first web apps with Next.js, TypeScript, React, Convex, and Supabase."
+    />
+    <meta name="theme-color" content="#060a18" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="aurora" aria-hidden="true">
+      <span class="orb orb-a"></span>
+      <span class="orb orb-b"></span>
+      <span class="orb orb-c"></span>
+    </div>
+
+    <header class="topbar glass-strong">
+      <div class="container topbar-inner">
+        <a class="brand" href="#top" aria-label="Fadil Bello home">
+          <span class="brand-mark">FB</span>
+          <span>Fadil Bello<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#projects">Work</a>
+          <a href="#skills">Stack</a>
+          <a href="#security">Security</a>
+          <a href="#about">About</a>
+        </nav>
+        <a class="btn btn-primary" href="#contact">Let&apos;s talk</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero container">
+        <div class="hero-copy">
+          <span class="pill">
+            <span class="status-dot"></span>
+            Available for remote contract &amp; full-time · WAT (Nigeria)
+          </span>
+          <h1>
+            Building clean, secure<br />
+            <span class="gradient-text">full-stack products</span>
+            that people actually use.
+          </h1>
+          <p class="lead">
+            I&apos;m <strong>Fadil Bello</strong>, a 20-year-old full-stack developer with
+            ~4 years of coding experience. I work across Next.js, React, TypeScript,
+            Node, Python, and AWS — and I care about the unglamorous parts that make
+            software trustworthy: authorization, data minimization, and reliable
+            integrations.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View selected work</a>
+            <a class="btn btn-glass" href="https://github.com/ThatTechGuy2023" target="_blank" rel="noopener noreferrer">
+              GitHub profile ↗
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card glass-strong" aria-label="Profile highlights">
+          <div class="card-header">
+            <span class="avatar">FB</span>
+            <div>
+              <p class="card-title">Fadil Bello</p>
+              <p class="card-sub">Full-Stack Developer · Nigeria</p>
+            </div>
+          </div>
+          <div class="stat-grid">
+            <div class="stat">
+              <span class="stat-value">~4<span class="stat-unit">yrs</span></span>
+              <span class="stat-label">Coding experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">3</span>
+              <span class="stat-label">Featured builds</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">WAT</span>
+              <span class="stat-label">UTC+1 · Remote-ready</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">TS</span>
+              <span class="stat-label">TypeScript-first</span>
+            </div>
+          </div>
+          <div class="card-note">
+            <span class="note-icon">✦</span>
+            Focus: Next.js App Router, typed APIs, role-based access, and
+            privacy-by-design workflows.
+          </div>
+        </aside>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section container">
+        <div class="section-head">
+          <span class="eyebrow">Selected work</span>
+          <h2>Projects with real engineering behind them</h2>
+          <p>
+            Each build shows a different side of how I work: full-stack product
+            thinking, authentication and data protection, and polished interface craft.
+          </p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project glass">
+            <div class="project-top">
+              <span class="project-index">01 / Featured take-home</span>
+              <span class="badge badge-accent">Privacy-first</span>
+            </div>
+            <h3>LendLoop</h3>
+            <p class="project-summary">
+              A neighborhood tool-lending web app built around data minimization and
+              explicit role boundaries. Public visitors see only tool names and
+              categories; signed-in members manage listings, borrow windows, approvals,
+              and an automation event ledger.
+            </p>
+            <ul class="project-points">
+              <li>Next.js 16 App Router, React 19, TypeScript, Tailwind 4 glass UI</li>
+              <li>Pure RBAC &amp; date-overlap policy module + HMAC-SHA256 webhook helper</li>
+              <li>Convex schema, indexes, Clerk JWT config &amp; idempotency key design</li>
+            </ul>
+            <div class="tags">
+              <span>Next.js</span><span>TypeScript</span><span>Convex</span><span>Clerk</span><span>Security</span>
+            </div>
+            <div class="project-links">
+              <a class="link-primary" href="https://github.com/ThatTechGuy2023/LendLoop" target="_blank" rel="noopener noreferrer">Source code ↗</a>
+              <a class="link-muted" href="https://github.com/ThatTechGuy2023/LendLoop#readme" target="_blank" rel="noopener noreferrer">Architecture notes ↗</a>
+            </div>
+          </article>
+
+          <article class="project glass">
+            <div class="project-top">
+              <span class="project-index">02 / Full-stack product</span>
+              <span class="badge badge-sky">Auth &amp; OTP</span>
+            </div>
+            <h3>AutoPrint</h3>
+            <p class="project-summary">
+              A mobile-first campus printing kiosk platform. Students upload documents,
+              configure print jobs, see a server-calculated price, and receive a
+              one-time collection code for a touchscreen kiosk.
+            </p>
+            <ul class="project-points">
+              <li>Next.js App Router + Supabase Auth, Postgres, and private Storage</li>
+              <li>Server-side OTP generation: hashed, expiring, attempt-limited, shown once</li>
+              <li>Dedicated Raspberry Pi touchscreen kiosk flow with file cleanup on completion</li>
+            </ul>
+            <div class="tags">
+              <span>Next.js</span><span>Supabase</span><span>Postgres</span><span>OTP</span><span>Kiosk</span>
+            </div>
+            <div class="project-links">
+              <a class="link-primary" href="https://github.com/ThatTechGuy2023/AutoPrint" target="_blank" rel="noopener noreferrer">Source code ↗</a>
+            </div>
+          </article>
+
+          <article class="project glass">
+            <div class="project-top">
+              <span class="project-index">03 / Interface craft</span>
+              <span class="badge badge-violet">Live demo</span>
+            </div>
+            <h3>VOLT</h3>
+            <p class="project-summary">
+              A responsive concept site for a fictional premium electric-vehicle brand,
+              focused on layout precision, motion, and component architecture.
+            </p>
+            <ul class="project-points">
+              <li>React, TypeScript, Vite, Tailwind CSS v4, React Router, Motion</li>
+              <li>Interactive configurator and structured data-driven vehicle views</li>
+              <li>Deployed with SPA routing configured for direct URL refreshes</li>
+            </ul>
+            <div class="tags">
+              <span>React</span><span>TypeScript</span><span>Vite</span><span>Tailwind</span><span>Motion</span>
+            </div>
+            <div class="project-links">
+              <a class="link-primary" href="https://github.com/ThatTechGuy2023/volt-react-2-" target="_blank" rel="noopener noreferrer">Source code ↗</a>
+              <a class="link-muted" href="https://volt-react-2.vercel.app" target="_blank" rel="noopener noreferrer">Live site ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section container">
+        <div class="section-head">
+          <span class="eyebrow">Toolkit</span>
+          <h2>What I build with</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="glass skill-card">
+            <h3>Frontend</h3>
+            <div class="chips">
+              <span>Next.js App Router</span><span>React</span><span>TypeScript</span>
+              <span>Tailwind CSS</span><span>Vite</span><span>Accessible UI</span>
+            </div>
+          </div>
+          <div class="glass skill-card">
+            <h3>Backend &amp; data</h3>
+            <div class="chips">
+              <span>Node.js</span><span>Python</span><span>Convex</span>
+              <span>PostgreSQL</span><span>Supabase</span><span>REST APIs</span>
+            </div>
+          </div>
+          <div class="glass skill-card">
+            <h3>Platform &amp; auth</h3>
+            <div class="chips">
+              <span>AWS</span><span>Clerk</span><span>Supabase Auth</span>
+              <span>Git &amp; CI</span><span>Vercel</span><span>n8n workflows</span>
+            </div>
+          </div>
+          <div class="glass skill-card">
+            <h3>Security habits</h3>
+            <div class="chips">
+              <span>Server-side RBAC</span><span>Data minimization</span>
+              <span>HMAC signing</span><span>Hashed OTPs</span><span>Idempotency</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Security -->
+      <section id="security" class="section container">
+        <div class="section-head">
+          <span class="eyebrow">Engineering mindset</span>
+          <h2>Security is a design constraint, not a final checkbox</h2>
+          <p>
+            Especially in healthcare-adjacent software, the safest systems are the ones
+            that never collect, expose, or replay more sensitive data than necessary.
+          </p>
+        </div>
+        <div class="principles">
+          <div class="glass principle">
+            <span class="principle-num">01</span>
+            <h3>Minimize what leaves the server</h3>
+            <p>
+              Public views return only the fields a visitor needs — in LendLoop, tool
+              name and category, never owner emails or contact details.
+            </p>
+          </div>
+          <div class="glass principle">
+            <span class="principle-num">02</span>
+            <h3>Enforce authorization server-side</h3>
+            <p>
+              Hiding a button is UX, not security. Every mutation checks the caller&apos;s
+              identity, role, and ownership before touching data.
+            </p>
+          </div>
+          <div class="glass principle">
+            <span class="principle-num">03</span>
+            <h3>Protect secrets and replays</h3>
+            <p>
+              HMAC-SHA256 signatures with timestamps and constant-time comparison,
+              idempotency keys on write-backs, and hashed, expiry-limited OTPs.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- About + Contact -->
+      <section id="about" class="section container">
+        <div class="about glass-strong">
+          <div>
+            <span class="eyebrow">About me</span>
+            <h2>Young engineer, serious about craft</h2>
+            <p>
+              I&apos;m Fadil Bello, based in Nigeria (West African Time). I&apos;ve spent
+              ~4 years building web applications and APIs, and I enjoy the full loop:
+              shaping an interface, designing the data model, locking down the
+              authorization rules, and making sure the integration actually works in
+              production.
+            </p>
+            <p>
+              I&apos;m looking for remote contract or full-time work with a team that
+              values clean code, security awareness, and ownership. WAT overlaps well
+              with US afternoon and evening hours.
+            </p>
+          </div>
+          <div id="contact" class="contact-card glass">
+            <h3>Get in touch</h3>
+            <p>Open to remote roles and technical discussions.</p>
+            <a class="contact-link" href="mailto:bello2fadil@gmail.com">
+              <span class="contact-icon">@</span>
+              <span>bello2fadil@gmail.com</span>
+            </a>
+            <a class="contact-link" href="https://github.com/ThatTechGuy2023" target="_blank" rel="noopener noreferrer">
+              <span class="contact-icon">⌘</span>
+              <span>github.com/ThatTechGuy2023</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© 2026 Fadil Bello · Built with care in Nigeria (WAT)</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
